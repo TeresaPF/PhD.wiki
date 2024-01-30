@@ -6,7 +6,7 @@ Welcome to the PhD wiki!
 * [Methods](https://github.com/TeresaPF/PhD/wiki/Methods)
 * [Databases]()
 * [Datasets]()
-* [Lab Notebooks]()
+* [Lab Notebook]()
 
 ## Notes
 
