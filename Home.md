@@ -2,7 +2,7 @@ Welcome to the PhD wiki!
 
 ## Research
 
-* [Projects]()
+* [Projects](https://github.com/TeresaPF/PhD/wiki/Projects)
 * [Methods]()
 * [Databases]()
 * [Datasets]()
